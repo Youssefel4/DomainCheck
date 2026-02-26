@@ -13,7 +13,9 @@ const PORT = process.env.PORT || 5000;
 // Security Middleware
 app.use(helmet());
 app.use(cors({
-    origin: ['http://localhost:5173', 'http://127.0.0.1:5173'],
+    origin: true, // During development/initial deployment, allow all for testing
+    // After deployment, the user should change this to their specific Netlify domain:
+    // origin: ['https://your-site-name.netlify.app', 'http://localhost:5173']
     methods: ['GET', 'POST'],
     credentials: true
 }));
