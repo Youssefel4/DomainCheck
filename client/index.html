@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="DomainCheck - Discover and secure your perfect domain name instantly with real-time GoDaddy pricing." />
+  <title>DomainCheck | Premium Domain Availability Search</title>
+  <script>
+    // Deter simple inspection (Right click & common keys)
+    // Note: This is a deterrent, real security is on the backend.
+    document.addEventListener('contextmenu', (e) => e.preventDefault());
+    document.onkeydown = (e) => {
+      if (e.keyCode == 123 || (e.ctrlKey && e.shiftKey && (e.keyCode == 'I'.charCodeAt(0) || e.keyCode == 'J'.charCodeAt(0) || e.keyCode == 'C'.charCodeAt(0))) || (e.ctrlKey && e.keyCode == 'U'.charCodeAt(0))) {
+        return false;
+      }
+    };
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
